@@ -4,7 +4,7 @@
 
 To run an interactive version of the model, follow the instructions in `Multimodal_Metaphor.ipynb`
 
-## See the Preprocessing/Models folder for
+# Model Development
 
 **Model Fine-tuning**
 * `MM_FT.ipynb` (adapted from unsloth)
@@ -16,12 +16,12 @@ To run an interactive version of the model, follow the instructions in `Multimod
 * `Generate_frame_descriptions.py`
 * `Create_vector_store.py`
 
-## See the results folder for
+## Results
 
-**MM vs. Dall-E 3 Comparision**
+**MM vs. Dall-E 3 Comparision (Text and Image Ouputs)**
 * `MM_dataset/Dall-E`
 
-**MM vs. I Spy Comparison** ([link](https://github.com/tuhinjubcse/VisualMetaphors))
+**MM vs. ([I Spy](https://github.com/tuhinjubcse/VisualMetaphors)) Comparison (Text and Image Ouputs)** 
 * `MM_dataset2/ISpy`
 
 ## See the Analysis folder for
