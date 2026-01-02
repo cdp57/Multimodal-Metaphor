@@ -21,7 +21,7 @@ To run an interactive version of the model, follow the instructions in `Multimod
 **MM vs. Dall-E 3 (Text and Image Ouputs)**
 * `MM_dataset/Dall-E`
 
-**MM vs. ([I Spy](https://github.com/tuhinjubcse/VisualMetaphors)) (Text and Image Ouputs)** 
+**MM vs. [I Spy](https://github.com/tuhinjubcse/VisualMetaphors) (Text and Image Ouputs)** 
 * `MM_dataset2/ISpy`
 
 ## Analysis
