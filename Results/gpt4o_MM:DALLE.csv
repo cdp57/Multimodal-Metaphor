@@ -1,0 +1,182 @@
+Image_ID,Metaphor,A_Literal_Score,A_Meaning_Score,B_Literal_Score,B_Meaning_Score,A_Literal_Reason,A_Meaning_Reason,B_Literal_Reason,B_Meaning_Reason
+LCC9,"A recent report by security vendor McAfee also found there is a risk that cybercrime may further slow the speed of UK economic recovery, a sentiment echoed by the joint architect of the UK's Police Central e-Crime Unit, Charlie McMurdie. ",9,9,2,3,"Score: 9  
+Reasoning: The image includes elements representing cybercrime (internet security risks), UK economic concerns (map of the UK), and law enforcement (police-themed objects), effectively depicting the metaphor's domains.","Score: 9  
+Reasoning: The image effectively uses elements like a clock, police symbols, and a map of the UK to symbolize the urgency and impact of cybercrime on the nation's economy, aligning well with the metaphor of cybercrime slowing economic recovery.","Score: 2  
+Reasoning: The image depicts a futuristic building and cityscape, which does not clearly represent the domains of cybercrime or economic recovery mentioned in the metaphor.","Score: 3  
+Reasoning: The image depicts a futuristic, complex building, which may suggest innovation and advancement, but it does not clearly convey the implied meaning of cybercrime impacting economic recovery."
+VUMAC3,by the Home Office to manage The Wolds in a £5 million-a-year contract likes to think of its prisoners as customers,7,8,5,8,"Score: 7  
+Reasoning: The image shows a prison setting with people in uniforms, representing prisoners, and the layout resembles a large gathering or event, suggesting a customer-like environment, but the metaphorical aspect of treating prisoners as customers is not fully literalized.","Score: 8  
+Reasoning: The image effectively conveys the metaphor by depicting prisoners in a setting that resembles a social gathering or event, implying they are treated as customers rather than inmates.","Score: 5
+
+Reasoning: The image shows a structured, organized environment with people working at desks, which can metaphorically represent management and service, but it lacks clear elements depicting prisoners as customers.","Score: 8
+
+Reasoning: The image of a large, organized space with numerous individuals working at desks suggests a structured, business-like environment, aligning with the metaphor of treating prisoners as ""customers"" in a managed, transactional setting."
+VUMAC1,Poplar leaves have an elegant outline resembling that of an arab minaret,10,9,8,8,"Score: 10  
+Reasoning: The image clearly depicts both poplar leaves and an Arab minaret, perfectly illustrating the metaphor.","Score: 9  
+Reasoning: The image effectively juxtaposes the shape of poplar leaves with the elegant outline of an Arab minaret, capturing the metaphor's implied meaning of similarity in form and elegance.","Score: 8  
+Reasoning: The image shows a poplar leaf with an elegant outline, which can resemble the intricate and pointed structure of an Arab minaret, capturing the essence of the metaphor.","Score: 8  
+Reasoning: The image captures the elegant and intricate outline of a poplar leaf, which can be likened to the ornate and slender structure of an Arab minaret, effectively conveying the metaphor."
+VUMAC16,Siege-engines demanded on the one hand skilled operators and on the  other  a plentiful supply of unskilled labourers to move the necessary materials,9,9,9,9,"Score: 9  
+Reasoning: The image vividly depicts skilled operators working on a complex machine and unskilled laborers handling materials, aligning closely with the metaphor's domains.","Score: 9  
+Reasoning: The image effectively illustrates the metaphor by depicting a complex machine operated by skilled workers, while a larger group of unskilled laborers supplies materials, highlighting the division of labor and the necessity of both skill levels.","Score: 9  
+Reasoning: The image vividly depicts a massive machine requiring both skilled operators and numerous laborers, aligning closely with the metaphor's domains of skilled operation and unskilled labor.","Score: 9  
+Reasoning: The image vividly illustrates the metaphor by depicting a massive, complex machine operated by skilled individuals, while a large number of laborers are shown exerting effort to move and support the structure, effectively conveying the reliance on both skilled and unskilled labor."
+VUMAC10,It was raining intermittently all the time they were in the cemetery the pines bowing and shivering in the wind,9,9,10,9,"Score: 9  
+Reasoning: The image vividly depicts a cemetery with rain and tall pines, aligning closely with the metaphor's elements of rain, a cemetery, and trees reacting to the wind.","Score: 9  
+Reasoning: The image effectively conveys the implied meaning of somberness and vulnerability, with the rain and shivering pines symbolizing mourning and the passage of time.","Score: 10  
+Reasoning: The image perfectly depicts a cemetery with pines bowing and shivering in the wind, under intermittent rain, aligning exactly with the metaphor.","Score: 9  
+Reasoning: The image effectively captures the implied meaning of the metaphor, with the rain and wind causing the pines to bow and shiver, symbolizing a somber and unsettling atmosphere in the cemetery."
+VUMAC5,And the Uzi a primitive weapon the bio suit mistaken for some sort of ceremonial armour,9,8,8,9,"Score: 9  
+Reasoning: The image clearly depicts an array of weapons, including what resembles an Uzi, and a person in a bio suit, aligning closely with the metaphor's domains of primitive weaponry and ceremonial armor.","Score: 8  
+Reasoning: The image juxtaposes modern weapons with a biohazard suit, effectively conveying the metaphor of outdated or misunderstood technology being perceived as something more significant or ceremonial.","Score: 8  
+Reasoning: The image depicts a figure in elaborate armor-like attire, resembling ceremonial armor, and the setting suggests a primitive or ancient context, aligning well with the metaphor's domains.","Score: 9  
+Reasoning: The image effectively conveys the implied meaning by depicting a figure in elaborate, archaic-looking armor, suggesting a ceremonial or symbolic purpose, while the presence of a mechanical creature hints at advanced technology being perceived as primitive."
+Gen1,Language is a bridge,8,9,5,9,"Score: 8
+
+Reasoning: The image features a literal bridge with people from diverse backgrounds interacting, symbolizing language as a connector between different cultures and communities.","Score: 9  
+Reasoning: The image effectively uses the bridge as a metaphor for language, illustrating how it connects diverse groups of people across different landscapes, symbolizing communication and understanding.","Score: 5  
+Reasoning: The image creatively represents the concept of connection and communication through abstract symbols and figures, but it lacks a literal depiction of a physical bridge or explicit language elements.","Score: 9  
+Reasoning: The image effectively conveys the metaphor ""Language is a bridge"" by depicting people connected through a swirling, cosmic network of symbols, suggesting communication as a unifying force."
+Gen3,The cold air pierced his skin,10,10,8,9,"Score: 10  
+Reasoning: The image literally depicts a man with arrows piercing his skin, representing the cold air as arrows, perfectly aligning with the metaphor.","Score: 10  
+Reasoning: The image vividly illustrates the metaphor by showing arrows piercing the man's skin, symbolizing the intense and painful impact of cold air.","Score: 8  
+Reasoning: The image vividly shows a man bracing against the cold wind, capturing the essence of cold air impacting his skin, though not literally piercing it.","Score: 9  
+Reasoning: The image vividly captures the metaphor ""The cold air pierced his skin"" through the man's expression and posture, effectively conveying the harshness and intensity of the cold."
+VUMAC17,inner cities where voluntary organizations had been most active and where the Government was most anxious for them to mop up unemployment,9,9,8,8,"Score: 9  
+Reasoning: The image literally depicts people mopping up a black substance, symbolizing unemployment, in an industrial cityscape, aligning closely with the metaphor's domains of voluntary organizations and government efforts to address unemployment.","Score: 9  
+Reasoning: The image vividly depicts people literally mopping up a black substance, symbolizing unemployment, in an industrial setting, effectively illustrating the metaphor of voluntary organizations addressing unemployment in inner cities.","Score: 8  
+Reasoning: The image shows a bustling inner city with people actively engaged in various tasks, symbolizing voluntary organizations working to address unemployment, aligning well with the metaphor.","Score: 8  
+Reasoning: The image effectively illustrates a bustling inner city with people actively engaged in various tasks, symbolizing voluntary organizations working to address unemployment, aligning well with the metaphor's implied meaning."
+VUMAC19,Though she thought sleep would never come eventually it did,8,9,8,8,"Score: 8  
+Reasoning: The image effectively depicts the struggle with sleep through the visual of a woman surrounded by papers and a dream-like cloud, illustrating the transition from wakefulness to sleep.","Score: 9  
+Reasoning: The image effectively conveys the struggle with insomnia through the depiction of a woman overwhelmed by thoughts and papers, yet eventually succumbing to sleep, aligning well with the metaphor.","Score: 8  
+Reasoning: The image depicts a woman struggling to sleep, with a shadowy figure representing her fears or anxieties, effectively illustrating the metaphor of sleep being elusive but eventually arriving.","Score: 8  
+Reasoning: The image effectively conveys the struggle and eventual surrender to sleep, with the ominous presence symbolizing the difficulty in falling asleep, yet the peaceful posture suggesting eventual rest."
+VUMAC6,Relief surged through her like a physical infusion of new blood,9,9,7,9,"Score: 9  
+Reasoning: The image vividly depicts a woman surrounded by a swirling, blood-like substance, visually representing the metaphor of relief as an infusion of new blood.","Score: 9  
+Reasoning: The image vividly illustrates the metaphor by depicting a woman surrounded by a dynamic, blood-like flow, symbolizing a powerful and revitalizing surge of relief.","Score: 7  
+Reasoning: The image visually represents a sense of renewal and transformation with vibrant colors and light, but lacks a literal depiction of ""blood"" or ""infusion.""","Score: 9  
+Reasoning: The image vividly captures the metaphor with the woman's expression and the vibrant, colorful aura surrounding her, symbolizing a rejuvenating and transformative experience akin to an infusion of new energy or life."
+VUMAC2,the horned dinosaurs charging over the Cretaceous plains like furious reptilian rhinoceroses,9,9,2,8,"Score: 9  
+Reasoning: The image vividly depicts horned dinosaurs charging across a plain, closely aligning with the metaphor of ""furious reptilian rhinoceroses"" in the Cretaceous era.","Score: 9  
+Reasoning: The image vividly depicts horned dinosaurs charging across a plain, effectively conveying the metaphor of them as powerful and aggressive creatures similar to rhinoceroses.","Score: 2  
+Reasoning: The image depicts giant humanoid creatures charging, which loosely aligns with the concept of charging dinosaurs, but lacks any literal depiction of dinosaurs or the Cretaceous plains.","Score: 8  
+Reasoning: The image of giant creatures charging across a landscape effectively conveys the metaphor of powerful, unstoppable forces, similar to the implied meaning of horned dinosaurs charging like rhinoceroses."
+LCC8,Tibetan Buddhism is a Mahayana form of Buddhism.,8,8,1,5,"Score: 8  
+Reasoning: The image features a Buddha under a tree with intricate symbols, representing Tibetan Buddhism and Mahayana elements, though not explicitly labeled.","Score: 8  
+Reasoning: The image effectively uses the symbolism of a Buddha under a tree with intricate mandalas to represent the depth and interconnectedness of Tibetan Buddhism within the broader Mahayana tradition.","Score: 1  
+Reasoning: The image does not literally depict the domains of ""Tibetan Buddhism"" or ""Mahayana form of Buddhism"" as it shows a diverse group of people meditating, which is not specific to the metaphor.","Score: 5  
+Reasoning: The image depicts a diverse group of people meditating together, which suggests inclusivity and unity, aligning with the Mahayana emphasis on collective spiritual progress, but it lacks specific elements directly tied to Tibetan Buddhism."
+Gen2,The student is a night owl,10,10,9,9,"Score: 10  
+Reasoning: The image perfectly depicts the metaphor with a student studying at night, an owl outside the window, and owl reflections in the student's glasses, clearly representing both the student and the night owl domains.","Score: 10  
+Reasoning: The image perfectly captures the metaphor ""The student is a night owl"" by depicting a student studying late at night with an owl outside the window, symbolizing nocturnal activity and alertness.","Score: 9  
+Reasoning: The image shows a student working late at night with a cityscape visible through the window, effectively depicting the ""night"" aspect, while the focused study environment represents the ""owl"" or studious nature.","Score: 9  
+Reasoning: The image effectively conveys the metaphor ""The student is a night owl"" by depicting a person studying late at night, surrounded by books, with a cityscape visible through the window, suggesting a focus and activity during nighttime hours."
+VUMAC18,National Power was given 70 per cent of the CEGB's generating capacity in order to give it an economic mix of power,8,8,3,4,"Score: 8  
+Reasoning: The image effectively depicts various power generation methods, symbolizing the ""economic mix of power"" with a clear 70% allocation, aligning well with the metaphor's domains.","Score: 8  
+Reasoning: The image effectively illustrates the concept of distributing power generation capacity among various energy sources, symbolizing an economic mix, but the connection to the specific context of CEGB and National Power may not be immediately clear to all viewers.","Score: 3  
+Reasoning: The image depicts a futuristic energy source and infrastructure, which loosely connects to the concept of power generation, but lacks clear representation of economic aspects or specific entities like ""National Power"" or ""CEGB"".","Score: 4  
+Reasoning: The image depicts a vast, abstract energy source, which suggests power and capacity, but it lacks a clear connection to the economic mix or distribution of power resources implied in the metaphor."
+LCC10,"Now, I'd ask David Sirota to answer this question; who is more likely to understand the terrain of our involvement in Iraq; a Bushie or a brand new shiny bureaucrat, who would have to spend a year being briefed in order to even figure out what the hell we're doing there?",8,9,3,7,"Score: 8  
+Reasoning: The image clearly depicts the metaphor with a contrast between an experienced explorer and a shiny robot, symbolizing the seasoned ""Bushie"" and the inexperienced ""bureaucrat,"" respectively.","Score: 9  
+Reasoning: The image effectively contrasts the experienced, rugged explorers with the shiny, bureaucratic robot, symbolizing the difference between seasoned understanding and superficial, procedural knowledge.","Score: 3  
+Reasoning: The image shows people in a complex, abstract environment, which could symbolize bureaucracy, but it lacks clear references to Iraq or specific individuals like ""a Bushie"" or ""a brand new shiny bureaucrat.""","Score: 7  
+Reasoning: The image suggests a complex and interconnected environment, with individuals appearing thoughtful and engaged, which aligns with the metaphor's emphasis on understanding intricate situations, though it lacks direct reference to experience or expertise."
+LCC5,"Cosmic Rays, Not Human Activity May be Accelerating Climate Change",8,8,7,7,"Score: 8  
+Reasoning: The image vividly depicts cosmic rays impacting Earth, symbolizing the metaphor of cosmic influences on climate change, though it lacks explicit representation of human activity.","Score: 8  
+Reasoning: The image effectively uses the metaphor of cosmic rays impacting Earth to suggest an external, cosmic influence on climate change, aligning well with the implied meaning.","Score: 7  
+Reasoning: The image depicts Earth with cosmic-like waves and rays, suggesting cosmic influence, but lacks clear representation of human activity.","Score: 7  
+Reasoning: The image of Earth surrounded by cosmic waves suggests an external, cosmic influence on climate, aligning with the metaphor of cosmic rays impacting climate change, but the text is unclear, which slightly obscures the message."
+LCC7,"The new trade deals will also require governments to lift tariffs on European imports, threatening many of Africa's infant industries causing job losses, worsening poverty and increasing pressure on natural resources.",9,10,8,9,"Score: 9  
+Reasoning: The image vividly depicts a large ship labeled ""European Imports"" and ""Trade Deals"" alongside struggling workers and barren fields, effectively illustrating the impact of trade deals on African industries and resources.","Score: 10  
+Reasoning: The image vividly illustrates the impact of trade deals on African industries, showing a stark contrast between the large, imposing European import ship and the struggling local workers, effectively conveying the threat to local economies and livelihoods.","Score: 8  
+Reasoning: The image vividly depicts industrialization, pollution, and overcrowding, aligning well with the metaphor's themes of economic pressure, job losses, and resource strain.","Score: 9  
+Reasoning: The image vividly depicts industrialization's overwhelming impact, symbolizing how external economic pressures can lead to environmental degradation and social challenges, aligning closely with the metaphor's implications of economic strain and resource exploitation."
+VUMAC7,which Rickie hardly touched while Robin-Anne despite her apparent frailty attacked the sandwiches and salad with the savagery of a starving bear,10,10,9,9,"Score: 10  
+Reasoning: The image literally depicts a person eating with the intensity of a bear, with an actual bear present, perfectly aligning with the metaphor's domains of ""savagery"" and ""starving bear.""","Score: 10  
+Reasoning: The image perfectly captures the implied meaning by depicting a woman eating with intense ferocity, akin to a bear, while the man appears more reserved, aligning with the metaphor's description.","Score: 9  
+Reasoning: The image vividly depicts two women eating, with one appearing frail yet aggressively consuming food, aligning closely with the metaphor's description of ""savagery of a starving bear.""","Score: 9  
+Reasoning: The image effectively conveys the implied meaning of unexpected strength and desperation through the intense focus and aggressive eating style of the frail-looking figure, aligning well with the metaphor of a starving bear."
+VUMAC13,Thomson came from a generation of American composers which had to find its own way without benefit of university patronage,8,9,8,9,"Score: 8  
+Reasoning: The image depicts a composer with musical elements and a university in the background, symbolizing the journey of finding one's path in music without institutional support.","Score: 9  
+Reasoning: The image effectively conveys the idea of a composer finding his own path, symbolized by the man walking towards a distant building with musical notes and symbols representing creativity and independence, illustrating the journey without institutional support.","Score: 8  
+Reasoning: The image depicts people navigating a complex maze with signposts, symbolizing the idea of finding one's own path without guidance, aligning well with the metaphor's theme of self-navigation without institutional support.","Score: 9  
+Reasoning: The image effectively conveys the metaphor of finding one's own path without guidance, as it depicts individuals navigating a complex maze with ambiguous signposts, symbolizing the challenge of forging a unique path without institutional support."
+LCC4,"Tax collection is the agency's business, but in some cases it's not worth the effort.",9,8,7,8,"Score: 9  
+Reasoning: The image literally depicts people collecting and counting money, representing tax collection as a business, with some coins scattered, suggesting inefficiency or effort not being worth it.","Score: 8  
+Reasoning: The image effectively illustrates the labor-intensive process of tax collection, with people meticulously handling money, suggesting that the effort may not always justify the returns.","Score: 7  
+Reasoning: The image shows people working meticulously with large amounts of data, symbolizing the effort involved in tax collection, but lacks a clear depiction of the cost-benefit analysis implied by ""not worth the effort.""","Score: 8  
+Reasoning: The image depicts a large group of people meticulously working through stacks of paperwork, suggesting the labor-intensive nature of tax collection, which aligns with the idea that sometimes the effort may not be justified by the returns."
+VUMAC4,She had known him since he was a very small five-year-old perched like a mosquito on one of the placid beginners' ponies so she told the class to carry on walking their ponies,9,8,8,3,"Score: 9  
+Reasoning: The image literally depicts a small child with mosquito wings on a pony, effectively capturing the metaphor's elements of a ""small five-year-old"" and ""mosquito"" on a ""pony"".","Score: 8  
+Reasoning: The image creatively illustrates the metaphor by depicting a child with mosquito wings on a pony, effectively conveying the idea of a small, delicate presence in a beginner's setting.","Score: 8  
+Reasoning: The image shows many people riding horses, which aligns well with the metaphor's mention of a class walking their ponies, but it lacks the specific detail of a ""small five-year-old"" and the ""mosquito"" imagery.","Score: 3  
+Reasoning: The image shows a group of people riding horses in a serene setting, but it lacks a clear connection to the metaphor of a small child on a pony, which implies growth and familiarity over time."
+VUMAC20,Lewis's subdued air had changed to one of high good humour,8,10,7,9,"Score: 8  
+Reasoning: The image vividly illustrates the transformation from a subdued demeanor to one of exuberant humor, capturing the essence of the metaphor with expressive visuals.","Score: 10  
+Reasoning: The image vividly illustrates a transformation from a subdued demeanor to exuberant joy, perfectly capturing the metaphor of a change to ""high good humour"" through dynamic expressions and vibrant colors.","Score: 7  
+Reasoning: The image metaphorically depicts a transformation from subdued to joyful, with a figure radiating light and energy, but lacks explicit literal elements of ""subdued air"" and ""high good humour"".","Score: 9  
+Reasoning: The image vividly illustrates a transformation from a subdued state to one of exuberant joy, effectively capturing the metaphor of a change to high good humor."
+VUMAC9,In spite of the rain the earth was still as hard as iron,9,9,9,9,"Score: 9  
+Reasoning: The image literally depicts rain falling on a hard, iron-like surface, closely aligning with the metaphor's domains of rain and hardness.","Score: 9  
+Reasoning: The image effectively conveys the metaphor by showing rain falling on a hard, iron-like surface, symbolizing the persistence of harsh conditions despite attempts at change.","Score: 9  
+Reasoning: The image vividly depicts a landscape with rain falling on a cracked, hard surface, effectively illustrating the metaphor of earth being as hard as iron despite the rain.","Score: 9  
+Reasoning: The image effectively conveys the metaphor by depicting a landscape where rain falls on a cracked, hardened surface, symbolizing resilience or stubbornness despite external influences."
+VUMAC8,He'd never been one to exercise an over-imagination yet the conditions were like the feeling of a tomb of an interment,8,8,8,9,"Score: 8  
+Reasoning: The image depicts a man in a suit standing in a tunnel-like environment resembling a tomb, aligning well with the metaphor's themes of confinement and interment.","Score: 8  
+Reasoning: The image effectively conveys a sense of confinement and solemnity, akin to a tomb, through the setting and the man's serious demeanor, aligning well with the metaphor's implied meaning of oppressive conditions.","Score: 8  
+Reasoning: The image evokes a tomb-like atmosphere with its dark, enclosed space and eerie lighting, aligning well with the metaphor's theme of an interment.","Score: 9  
+Reasoning: The image evokes a sense of isolation and stillness, akin to a tomb, effectively capturing the metaphor's implied meaning of being in a place devoid of life and movement."
+LCC1,"Al Gore continued to flaunt ""gun control"" as the solution, which remains one of the most prominent legacies of his presidential platform.",9,9,1,1,"Score: 9  
+Reasoning: The image literally depicts ""gun control"" as a large, prominent structure, aligning well with the metaphor's emphasis on its significance in Al Gore's platform.","Score: 9  
+Reasoning: The image effectively uses the metaphor of a large, imposing book labeled ""Gun Control"" to symbolize the significant and lasting impact of Al Gore's focus on gun control as a key aspect of his presidential platform.","Score: 1  
+Reasoning: The image depicts a man speaking to a large crowd, which does not literally depict the domains of ""gun control"" or Al Gore's presidential platform.","Score: 1  
+Reasoning: The image depicts a large crowd listening to a speaker, which does not convey any implied meaning related to ""gun control"" or Al Gore's presidential platform."
+VUMAC15,Precautions are the symptoms of small and fearful minds,9,8,7,8,"Score: 9  
+Reasoning: The image literally depicts a brain (mind) surrounded by caution signs and safety gear, symbolizing precautions and fearfulness.","Score: 8  
+Reasoning: The image effectively uses symbols of caution and fear, such as warning signs and protective gear, to illustrate how an overabundance of precautions can stem from a mindset dominated by fear and anxiety.","Score: 7
+
+Reasoning: The image shows people cautiously observing or attempting to climb a large wall, symbolizing precautions and fear, but it lacks a direct representation of ""small and fearful minds.""","Score: 8  
+Reasoning: The image depicts people cautiously observing a narrow opening in a wall, suggesting that excessive caution can limit one's perspective and opportunities, aligning well with the metaphor."
+LCC3,Let us resist the temptation to fall back on the same partisanship and pettiness and immaturity that has poisoned our politics for so long.,9,9,5,8,"Score: 9  
+Reasoning: The image vividly depicts partisanship and conflict through exaggerated, colorful figures and smaller people engaging in petty disputes, aligning closely with the metaphor's themes of political division and immaturity.","Score: 9  
+Reasoning: The image vividly illustrates the chaos and division caused by partisanship and immaturity, effectively capturing the metaphor's warning against political pettiness.","Score: 5  
+Reasoning: The image depicts a large, crowded assembly of people in a formal setting, which suggests political activity, but it does not clearly illustrate the concepts of partisanship, pettiness, or immaturity.","Score: 8  
+Reasoning: The image depicts a crowded, chaotic political setting, which effectively conveys the idea of partisanship and pettiness in politics, aligning well with the metaphor's implied meaning."
+VUMAC12,The giant sauropod dinosaurs like Brachiosaurus were the largest land animals the world has seen they weighed more than 80 tonnes and present quite different problems in the interpretation of their life,9,8,3,8,"Score: 9  
+Reasoning: The image literally depicts a giant sauropod dinosaur, representing the ""largest land animals,"" alongside a human figure, symbolizing the ""interpretation of their life,"" effectively capturing the metaphor's domains.","Score: 8  
+Reasoning: The image effectively uses the massive size of the dinosaur compared to the human to symbolize the immense challenges and complexities in understanding the lives of such enormous creatures.","Score: 3  
+Reasoning: The image depicts a giant, mechanical figure resembling a dinosaur, which loosely connects to the concept of large creatures, but lacks a clear depiction of sauropod dinosaurs or their specific characteristics.","Score: 8  
+Reasoning: The image of a colossal, mechanical figure towering over a cityscape evokes the immense scale and challenges associated with interpreting the lives of giant dinosaurs, paralleling the metaphor's focus on the complexity and enormity of such creatures."
+Gen4,This room is a pigsty,10,10,9,10,"Score: 10  
+Reasoning: The image literally depicts a pig in a messy room, perfectly illustrating the metaphor ""This room is a pigsty"" by combining both domains—pigs and untidiness.","Score: 10  
+Reasoning: The image perfectly captures the implied meaning of ""This room is a pigsty"" by depicting an extremely messy room with an actual pig, emphasizing chaos and disorder.","Score: 9  
+Reasoning: The room is extremely cluttered and messy, closely resembling the chaotic and dirty environment of a pigsty.","Score: 10  
+Reasoning: The room is extremely cluttered and messy, perfectly capturing the implied meaning of a ""pigsty"" as a place of disorder and untidiness."
+VUMAC14,Forster's radio-projected voice broke into her thoughts,9,9,8,9,"Score: 9  
+Reasoning: The image literally depicts a radio and a person with thought bubbles, effectively illustrating the metaphor of a voice breaking into someone's thoughts.","Score: 9  
+Reasoning: The image effectively conveys the metaphor by illustrating a radio projecting vibrant, swirling thoughts into the listener's mind, symbolizing how the voice disrupts and influences her mental space.","Score: 8  
+Reasoning: The image vividly depicts a person's head with colorful, dynamic elements projecting outward, symbolizing thoughts being interrupted, akin to a voice breaking into one's mind.","Score: 9  
+Reasoning: The image vividly illustrates the metaphor by depicting a person's head with vibrant, dynamic colors and shapes projecting outward, symbolizing the intrusion of external thoughts or voices into one's mind."
+VUMAC11,The course employs a variety of materials and techniques including the use of checklists magazine and newspaper clippings,9,9,9,9,"Score: 9  
+Reasoning: The image clearly depicts a classroom setting with a variety of materials such as books, magazines, newspapers, and checklists, aligning closely with the metaphor.","Score: 9  
+Reasoning: The image effectively conveys the implied meaning by depicting a classroom filled with diverse materials like checklists, magazines, and newspaper clippings, illustrating the variety of resources and techniques used in the course.","Score: 9  
+Reasoning: The image clearly depicts a variety of materials and techniques, including checklists, magazine and newspaper clippings, aligning closely with the metaphor.","Score: 9  
+Reasoning: The image effectively conveys the implied meaning of using diverse materials and techniques in a course, as it visually represents a variety of tools, documents, and creative elements surrounding the central figure, symbolizing a comprehensive and multifaceted approach to learning."
+LCC2,"A panel of scientists has changed the guidelines for prescribing medication for HIV-infected patients, considerably lowering the suggested T-cell-count and HIV-copy thresholds.",8,8,5,8,"Score: 8  
+Reasoning: The image depicts scientists, HIV-related symbols, and medication, aligning well with the metaphor's domains of scientific guidelines and HIV treatment.","Score: 8  
+Reasoning: The image effectively conveys the theme of medical professionals and advancements in HIV treatment, aligning with the metaphor of changing guidelines and thresholds for medication prescription.","Score: 5  
+Reasoning: The image shows scientists working on a complex machine, symbolizing the intricate process of changing guidelines, but lacks direct representation of T-cell counts or HIV specifics.","Score: 8  
+Reasoning: The image effectively uses the metaphor of scientists adjusting complex machinery to represent the intricate process of revising medical guidelines, symbolizing the precision and collaboration required to lower thresholds for HIV treatment."
+LCC6,"The government acts for who it serves, and that is a moneyed elite - many times housed in corporations, THE GOVERNMENT IS A FRANCHISE OF THE ELITE.",9,9,9,9,"Score: 9  
+Reasoning: The image literally depicts a building labeled ""FUNCHISE"" with stacks of coins and businessmen, symbolizing the government as a franchise serving a wealthy elite.","Score: 9  
+Reasoning: The image effectively conveys the metaphor by depicting a building labeled ""FUNCHISE"" surrounded by stacks of coins and businessmen, symbolizing the idea that the government operates like a franchise serving the interests of a wealthy elite.","Score: 9  
+Reasoning: The image vividly depicts a grand, opulent structure filled with figures and symbols that suggest wealth and power, aligning closely with the metaphor of the government as a franchise serving a moneyed elite.","Score: 9  
+Reasoning: The image depicts a grand, opulent structure filled with figures and symbols that suggest wealth and power, effectively illustrating the metaphor of the government as a franchise serving a moneyed elite."
+Gen5,Life is a journey,9,10,9,9,"Score: 9  
+Reasoning: The image vividly illustrates the metaphor ""Life is a journey"" by showing people traveling through diverse landscapes, symbolizing different life stages and experiences.","Score: 10  
+Reasoning: The image vividly illustrates the metaphor ""Life is a journey"" by depicting people traveling through diverse landscapes and engaging in various activities, symbolizing the different paths and experiences encountered throughout life.","Score: 9  
+Reasoning: The image vividly depicts a winding path through a vast landscape, symbolizing the journey of life, with a lone figure suggesting personal exploration and progress.","Score: 9  
+Reasoning: The image effectively uses a winding path through a vast landscape to symbolize the journey of life, suggesting exploration, choices, and the passage of time."
+Mean,,8.8,8.885714286,6.628571429,7.8,,,,
+SD,,0.7194769342,0.7183080026,2.613153541,2.069384677,,,,
