@@ -1,10 +1,10 @@
 # Multimodal Metaphor: Using LLMs to Generate Visual Representations of Written Metaphors
 
-## Model
+# Model
 
 To run an interactive version of the model, follow the instructions in `Multimodal_Metaphor.ipynb`
 
-# Model Development
+## Model Development
 
 **Model Fine-tuning**
 * `MM_FT.ipynb` (adapted from unsloth)
@@ -18,13 +18,13 @@ To run an interactive version of the model, follow the instructions in `Multimod
 
 ## Results
 
-**MM vs. Dall-E 3 Comparision (Text and Image Ouputs)**
+**MM vs. Dall-E 3 (Text and Image Ouputs)**
 * `MM_dataset/Dall-E`
 
-**MM vs. ([I Spy](https://github.com/tuhinjubcse/VisualMetaphors)) Comparison (Text and Image Ouputs)** 
+**MM vs. ([I Spy](https://github.com/tuhinjubcse/VisualMetaphors)) (Text and Image Ouputs)** 
 * `MM_dataset2/ISpy`
 
-## See the Analysis folder for
+## Analysis
 
 **Fine-tuning model comparison**
 * `MM_Validate_FT.ipynb`
