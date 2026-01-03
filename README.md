@@ -23,6 +23,7 @@ To run an interactive version of the model, follow the instructions in `Multimod
 
 **MM vs. [I Spy](https://github.com/tuhinjubcse/VisualMetaphors) (Text and Image Ouputs)** 
 * `MM_dataset2/ISpy`
+* ISpy images for model comparison are sourced from the [HAIVMet dataset](https://zenodo.org/records/8011133)
 
 ## Analysis
 
@@ -31,3 +32,5 @@ To run an interactive version of the model, follow the instructions in `Multimod
 
 **LLM Image Analysis**
 * `LLM_judge.ipynb`
+
+All text and image outputs are released under the CreativeCommons-Attribution-NonCommercial-ShareAlike v4.0 license (https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode).
