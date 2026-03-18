@@ -1,4 +1,4 @@
-# Multimodal Metaphor: Using LLMs to Generate Visual Representations of Written Metaphors
+# Multimodal Metaphor: Using LLMs to Generate Visualizations of Linguistic Metaphors
 
 # Model
 
@@ -19,7 +19,7 @@ To run an interactive version of the model, follow the instructions in `Multimod
 ## Results
 
 **MM vs. [I Spy](https://github.com/tuhinjubcse/VisualMetaphors) (Text Outputs)** 
-* `metaphor_interpretation.csv`
+* `metaphor_interpretations.csv`
 * I Spy images for model comparison are sourced from the [HAIVMet dataset](https://zenodo.org/records/8011133)
 
 ## Analysis
@@ -28,7 +28,6 @@ To run an interactive version of the model, follow the instructions in `Multimod
 * `MM_Validate_FT.ipynb`
 
 **Image Analysis**
-* `Prolific_survey.ipynb`
 * `Survey_analysis.ipynb`
 * `LLM_judge.ipynb`
 
