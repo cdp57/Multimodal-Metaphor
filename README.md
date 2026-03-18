@@ -19,7 +19,7 @@ To run an interactive version of the model, follow the instructions in `Multimod
 ## Results
 
 **MM vs. [I Spy](https://github.com/tuhinjubcse/VisualMetaphors) (Text Outputs)** 
-* `metaphor_interpretations.csv`
+* `metaphor_interpretations.csv` (corresponding metaphors for generated images)
 * I Spy images for model comparison are sourced from the [HAIVMet dataset](https://zenodo.org/records/8011133)
 
 ## Analysis
