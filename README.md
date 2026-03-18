@@ -28,6 +28,7 @@ To run an interactive version of the model, follow the instructions in `Multimod
 * `MM_Validate_FT.ipynb`
 
 **Image Analysis**
+* `MM_survey.pdf` (survey document)
 * `Survey_analysis.ipynb`
 * `LLM_judge.ipynb`
 
