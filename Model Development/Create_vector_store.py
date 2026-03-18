@@ -15,7 +15,7 @@ segments = all_text.split("BREAK")
 # Clean up segments by stripping whitespace and removing empty segments.
 segments = [seg.strip() for seg in segments if seg.strip()]
 
-pc = Pinecone(api_key='pcsk_qSLce_JTFSKgxVASiT2oGxES1Webo5f4s1n9tubdzCGqQP6tZb7zkcy4W5bsAJMMsskuS')
+pc = Pinecone(api_key='SECRET_KEY')
 
 # Define index name and embedding dimension
 index_name = "mm-chatbot"
@@ -44,7 +44,7 @@ index = pc.Index(index_name)
 texts = segments
 
 client = OpenAI(
-    api_key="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",
+    api_key="SECRET_KEY",
     )
 
 # Function to retrieve an embedding from OpenAI for a given string.
